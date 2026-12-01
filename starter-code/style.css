@@ -250,6 +250,22 @@ p {
   text-wrap: pretty;
 }
 
+footer {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  text-align: center;
+  padding: calc(var(--spacing) * 6) 0;
+  display: flex;
+  justify-content: center;
+}
+
+header {
+  padding: calc(var(--spacing) * 6) 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
@@ -332,4 +348,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   justify-content: space-between;
   align-items: center;
   padding: 1rem 0;
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
 }
