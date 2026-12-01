@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body classname="content-grid">
+  <body>
     <header class="header">
       <div class="logo">
         <svg
@@ -51,10 +51,10 @@
       </div>
     </header>
 
-    <main>
+    <main class="content-grid">
       <div class="hero-section">
         <!-- utilities classes for tags? -->
-        <div classname="tag">Upptäck. Upplev. Minns.</div>
+        <div class="tag">Upptäck. Upplev. Minns.</div>
         <h1>Hitta lokala evenemang du kommer älska</h1>
         <p>
           Från konserter och marknader till workshops och familjeaktiviteter.
@@ -64,7 +64,7 @@
         <button>Se helgens tips</button>
       </div>
 
-      <div class="search-section">
+      <div class="search-section full-width">
         <p>Hitta rätt evenemang</p>
 
         <form>
@@ -82,7 +82,7 @@
         </form>
       </div>
 
-      <div class="popular-events-section">
+      <div class="popular-events-section breakout">
         <h1>Populära evenemang</h1>
         <button>Se alla evenemang</button>
 
@@ -110,24 +110,87 @@
           Jazzkväll på Vasateatern Konsert 3 juni Vasateatern, Göteborg
         </div>
       </div>
-      <!-- TODO: lookup what the term is for this type of feature.  -->
-      <div class="temporary-name">
+      <div class="feature-section full-width">
         <div class="card">
-          Gratis & prisvärt Hitta massor av evenemang som är gratis eller snälla
-          mot plånboken.
+          <div class="icon-wrapper">
+            <svg
+              class="m-1 text-emerald-800"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"
+              ></path>
+              <line x1="9" y1="5" x2="9" y2="19"></line>
+            </svg>
+          </div>
+
+          <h3>Gratis & prisvärt</h3>
+          <a
+            >Hitta massor av evenemang som är gratis eller snälla mot plånboken.
+          </a>
         </div>
         <div class="card">
-          För alla åldrar Aktiviteter för både stora och små - hitta något som
-          passar hela familjen.
+          <div class="icon-wrapper">
+            <svg
+              class="m-1 text-emerald-800"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3>För alla åldrar</h3>
+          <p>
+            Aktiviteter för både stora och små - hitta något som passar hela
+            familjen.
+          </p>
         </div>
         <div class="card">
-          Nära dig Upptäck evenemang i ditt område och stöd lokala arrangörer.
+          <div class="icon-wrapper">
+            <div class="icon-wrapper">
+              <svg
+                class="m-1 text-emerald-800"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+          </div>
+          <h3>Nära dig</h3>
+          <p>Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
         </div>
       </div>
     </main>
 
     <footer>
-      <div class="footer-logo">
+      <div class="footer-logo-content">
         <div class="logo">
           <svg
             width="32"
