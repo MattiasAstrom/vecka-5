@@ -339,6 +339,32 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   grid-template-columns: inherit;
 }
 
+.popular-events-section {
+  display: grid;
+  grid-template-rows: repeat(2, auto);
+
+  h1,
+  button {
+    grid-column: span 3;
+  }
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.event-card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.event-card {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
 .search-section,
 .feature-section {
   grid-column: content;
