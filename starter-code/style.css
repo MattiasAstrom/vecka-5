@@ -407,7 +407,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 .event-card {
   display: grid;
-  grid-template-rows: 1fr 1fr;
+  grid-template-rows: auto 1fr;
   outline: 1px solid var(--gray-300);
   border-radius: 0.5rem;
   margin-block: 0.5rem;
@@ -422,6 +422,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   display: grid;
   grid-template: 1fr / 1fr;
 }
+
 .event-image img,
 .event-image svg {
   grid-area: 1 / 1;
@@ -450,8 +451,15 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   display: grid;
   grid-template-rows: auto auto auto;
   gap: var(--spacing);
-  padding-inline-start: 0.5rem;
-  padding-inline-end: 0.5rem;
+  padding-inline-start: 1.5rem;
+  padding-inline-end: 1.5rem;
+  padding-block-start: 0.5rem;
+  padding-block-end: 0.5rem;
+
+  h3 {
+    padding-block-start: 0.5rem;
+    padding-block-end: 0.5rem;
+  }
 }
 .event-date-tag {
   display: flex;
