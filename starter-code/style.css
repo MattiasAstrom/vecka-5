@@ -518,9 +518,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   border-radius: 0.5rem;
 
   .card {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
   }
 
   .icon-wrapper {
@@ -531,6 +530,35 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     height: 3rem;
     border-radius: 50%;
     background-color: var(--emerald-800);
+  }
+}
+.feature-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  .card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    align-items: start;
+
+    h3,
+    p {
+      grid-column: 2;
+      margin: 0;
+    }
+  }
+
+  .icon-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: var(--emerald-800);
+    grid-column: 1;
+    grid-row: 1 / span 2;
   }
 }
 
