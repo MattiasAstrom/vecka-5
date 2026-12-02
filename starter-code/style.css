@@ -474,7 +474,6 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   grid-column: full-width;
   grid-template-columns: inherit;
   margin-block-start: 2rem;
-  margin-block-end: 2rem;
 }
 
 .search-section {
@@ -595,20 +594,27 @@ header {
 
 /* FOOTER */
 footer {
-  color: var(--gray-600);
-  text-align: center;
-  padding: calc(var(--spacing) * 6) 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 1rem 0;
+  padding: 5rem;
+  color: var(--white);
+  background-color: var(--gray-950);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  align-items: start;
+  gap: 1rem;
 
   .footer-logo-content {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     text-align: left;
+  }
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
