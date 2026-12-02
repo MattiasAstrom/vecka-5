@@ -481,6 +481,34 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   background-color: var(--purple-100);
   padding-block: 2rem;
   padding-inline: 1rem;
+
+  form {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+
+    .form-section {
+      margin-block-end: 1rem;
+      margin-block-start: 1rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .form-section:last-child {
+      flex: 0 1 auto;
+    }
+    a {
+      display: block;
+    }
+
+    input,
+    select {
+      padding: 0.5rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--gray-300);
+      background-color: var(--white);
+    }
+  }
 }
 
 .feature-section {

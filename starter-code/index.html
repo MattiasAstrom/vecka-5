@@ -75,20 +75,31 @@
 
       <div class="search-section full-width">
         <div class="search-content">
-          <p>Hitta rätt evenemang</p>
+          <h3>Hitta rätt evenemang</h3>
 
           <form>
-            <input type="text" placeholder="Sökord" />
-            <select>
-              <option value="">Alla kategorier</option>
-              <option value="konsert">Konsert</option>
-              <option value="marknad">Marknad</option>
-              <option value="workshop">Workshop</option>
-              <option value="familj">Familj</option>
-              <option value="sport">Sport / Hälsa</option>
-            </select>
-            <input type="date" />
-            <button type="submit">Sök evenemang</button>
+            <div class="form-section">
+              <label>Sökord</label>
+              <input type="text" placeholder="Sök på t.ex. konsert, yoga..." />
+            </div>
+            <div class="form-section">
+              <label for="category">Kategori</label>
+              <select id="category" name="category">
+                <option value="">Alla kategorier</option>
+                <option value="konsert">Konsert</option>
+                <option value="marknad">Marknad</option>
+                <option value="workshop">Workshop</option>
+                <option value="familj">Familj</option>
+                <option value="sport">Sport / Hälsa</option>
+              </select>
+            </div>
+            <div class="form-section">
+              <label for="date">Datum</label>
+              <input type="date" id="date" />
+            </div>
+            <div class="form-section">
+              <button type="submit">Sök evenemang</button>
+            </div>
           </form>
         </div>
       </div>
