@@ -51,7 +51,7 @@
       </div>
     </header>
 
-    <main>
+    <main class="full-width">
       <div class="hero-section">
         <div class="hero-content">
           <!-- utilities classes for tags? -->
@@ -74,24 +74,26 @@
       </div>
 
       <div class="search-section full-width">
-        <p>Hitta rätt evenemang</p>
+        <div class="search-content">
+          <p>Hitta rätt evenemang</p>
 
-        <form>
-          <input type="text" placeholder="Sökord" />
-          <select>
-            <option value="">Alla kategorier</option>
-            <option value="konsert">Konsert</option>
-            <option value="marknad">Marknad</option>
-            <option value="workshop">Workshop</option>
-            <option value="familj">Familj</option>
-            <option value="sport">Sport / Hälsa</option>
-          </select>
-          <input type="date" />
-          <button type="submit">Sök evenemang</button>
-        </form>
+          <form>
+            <input type="text" placeholder="Sökord" />
+            <select>
+              <option value="">Alla kategorier</option>
+              <option value="konsert">Konsert</option>
+              <option value="marknad">Marknad</option>
+              <option value="workshop">Workshop</option>
+              <option value="familj">Familj</option>
+              <option value="sport">Sport / Hälsa</option>
+            </select>
+            <input type="date" />
+            <button type="submit">Sök evenemang</button>
+          </form>
+        </div>
       </div>
 
-      <div class="popular-events-section breakout">
+      <div class="popular-events-section">
         <div class="section-header">
           <h2>Populära evenemang</h2>
           <button>Se alla evenemang -></button>
@@ -134,61 +136,10 @@
           </div>
         </div>
       </div>
-      <div class="feature-section full-width">
-        <div class="card">
-          <div class="icon-wrapper">
-            <svg
-              class="m-1 text-emerald-800"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path
-                d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"
-              ></path>
-              <line x1="9" y1="5" x2="9" y2="19"></line>
-            </svg>
-          </div>
 
-          <h3>Gratis & prisvärt</h3>
-          <a
-            >Hitta massor av evenemang som är gratis eller snälla mot plånboken.
-          </a>
-        </div>
-        <div class="card">
-          <div class="icon-wrapper">
-            <svg
-              class="m-1 text-emerald-800"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-              <circle cx="9" cy="7" r="4"></circle>
-              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-            </svg>
-          </div>
-          <h3>För alla åldrar</h3>
-          <p>
-            Aktiviteter för både stora och små - hitta något som passar hela
-            familjen.
-          </p>
-        </div>
-        <div class="card">
-          <div class="icon-wrapper">
+      <div class="feature-section full-width">
+        <div class="feature-content">
+          <div class="card">
             <div class="icon-wrapper">
               <svg
                 class="m-1 text-emerald-800"
@@ -202,13 +153,69 @@
                 stroke-linejoin="round"
                 aria-hidden="true"
               >
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                <circle cx="12" cy="10" r="3"></circle>
+                <path
+                  d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"
+                ></path>
+                <line x1="9" y1="5" x2="9" y2="19"></line>
               </svg>
             </div>
+            <h3>Gratis & prisvärt</h3>
+            <a
+              >Hitta massor av evenemang som är gratis eller snälla mot
+              plånboken.
+            </a>
           </div>
-          <h3>Nära dig</h3>
-          <p>Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
+          <div class="card">
+            <div class="icon-wrapper">
+              <svg
+                class="m-1 text-emerald-800"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>För alla åldrar</h3>
+            <p>
+              Aktiviteter för både stora och små - hitta något som passar hela
+              familjen.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon-wrapper">
+              <div class="icon-wrapper">
+                <svg
+                  class="m-1 text-emerald-800"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+            </div>
+            <h3>Nära dig</h3>
+            <p>Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
+          </div>
         </div>
       </div>
     </main>

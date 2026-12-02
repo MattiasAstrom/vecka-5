@@ -235,16 +235,7 @@ body {
   font-family: var(--font-inter);
   color: var(--gray-900);
   background-color: var(--white);
-  grid-template-rows: auto 1fr auto;
-  grid-template-areas:
-    "header"
-    "main"
-    "footer";
-
-  min-height: 100vh;
-  width: minmax(300px, 1920px);
 }
-
 h1,
 h2,
 h3,
@@ -335,7 +326,6 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 }
 
 /* HERO SECTION  */
-
 .hero-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -372,8 +362,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     grid-row: span 2;
   }
 }
-/* POPULAR EVENTS */
 
+/* POPULAR EVENTS */
 .popular-events-section {
   display: grid;
   grid-template-rows: repeat(2, auto);
@@ -403,26 +393,20 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 /* SEARCH & FEATURE SECTIONS */
 .search-section,
 .feature-section {
-  grid-column: content;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding: 2rem;
-  border-radius: 0.5rem;
+  display: grid;
+  grid-column: full-width;
+  grid-template-columns: inherit;
+  margin-block-start: 2rem;
+  margin-block-end: 2rem;
 }
 
 .search-section {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding: 2rem;
   background-color: var(--purple-100);
-  border-radius: 0.5rem;
+  padding-block: 2rem;
+  padding-inline: 1rem;
 }
 
 .feature-section {
-  display: flex;
-  flex-direction: row;
   gap: 1rem;
   padding: 2rem;
   background-color: var(--emerald-100);
@@ -493,6 +477,16 @@ footer {
     align-items: center;
     text-align: left;
   }
+}
+
+/* TAG */
+.tag {
+  display: inline-block;
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+  border-radius: 0.5rem;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  text-transform: uppercase;
 }
 
 /* UTILITY CLASSES */
