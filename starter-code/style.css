@@ -488,22 +488,21 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   padding-inline: 1rem;
 
   form {
-    display: flex;
-    align-items: flex-end;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 1rem;
 
     .form-section {
       margin-block-end: 1rem;
       margin-block-start: 1rem;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-    .form-section:last-child {
-      flex: 0 1 auto;
+      display: grid;
     }
     a {
       display: block;
+    }
+
+    .form-section:last-child {
+      align-self: end;
     }
 
     input,
@@ -745,6 +744,11 @@ footer {
       grid-row: span 2;
     }
   }
+
+  .search-section form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* phone */
@@ -758,5 +762,9 @@ footer {
         grid-row: span 1;
       }
     }
+  }
+  .search-section form {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
   }
 }
