@@ -540,10 +540,12 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     background-color: var(--emerald-800);
   }
 }
+
 .feature-content {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-items: center;
+  justify-content: center;
   gap: 1rem;
   padding: 2rem;
 
@@ -552,11 +554,10 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     grid-template-columns: auto 1fr;
     gap: 1rem;
     align-items: start;
-
     h3,
-    p {
+    p,
+    a {
       grid-column: 2;
-      margin: 0;
     }
   }
 
@@ -760,48 +761,55 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .feature-card {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    text-align: center;
-    .icon-wrapper {
-      grid-column: 1;
-      grid-row: auto;
-    }
-
-    h3,
-    p {
-      grid-column: 1;
-    }
-  }
-}
-
-/* phone */
-@media (max-width: 600px) {
-  .hero-section {
-    .hero-images {
-      display: grid;
+  .feature-content {
+    .feature-card {
       grid-template-columns: 1fr;
+      grid-template-rows: auto auto auto;
 
-      img {
-        grid-row: span 1;
+      h3 {
+        grid-column: 1;
+        grid-row: 2;
+      }
+      p,
+      a {
+        grid-column: 1;
+        grid-row: 3;
       }
     }
-  }
-  .search-section form {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-  }
-  .event-card-container {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    .icon-wrapper {
+      grid-column: 1;
+      grid-row: 1;
+      justify-self: center;
+    }
   }
 
-  .popular-events-section .section-header h2 {
-    max-width: 150px;
-  }
-  .feature-content {
-    grid-template-columns: 1fr;
+  /* phone */
+  @media (max-width: 600px) {
+    .hero-section {
+      .hero-images {
+        display: grid;
+        grid-template-columns: 1fr;
+
+        img {
+          grid-row: span 1;
+        }
+      }
+    }
+    .search-section form {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+    }
+    .event-card-container {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+    }
+
+    .popular-events-section .section-header h2 {
+      max-width: 150px;
+    }
+    .feature-content {
+      grid-template-columns: 1fr;
+    }
   }
 
   .footer-content {
