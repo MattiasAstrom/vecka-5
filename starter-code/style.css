@@ -530,11 +530,6 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   background-color: var(--emerald-100);
   border-radius: 0.5rem;
 
-  .card {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-  }
-
   .icon-wrapper {
     display: flex;
     justify-content: center;
@@ -548,8 +543,11 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 .feature-content {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
 
-  .card {
+  .feature-card {
     display: grid;
     grid-template-columns: auto 1fr;
     gap: 1rem;
@@ -761,6 +759,21 @@ footer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .feature-card {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    .icon-wrapper {
+      grid-column: 1;
+      grid-row: auto;
+    }
+
+    h3,
+    p {
+      grid-column: 1;
+    }
+  }
 }
 
 /* phone */
@@ -786,5 +799,8 @@ footer {
 
   .popular-events-section .section-header h2 {
     max-width: 150px;
+  }
+  .feature-content {
+    grid-template-columns: 1fr;
   }
 }
