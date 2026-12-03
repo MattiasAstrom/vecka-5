@@ -405,8 +405,11 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     margin-block-start: 1rem;
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    text-align: center;
+    align-items: end;
+  }
+  .section-header h2 span {
+    display: block;
+    align-self: left;
   }
 }
 
@@ -721,6 +724,10 @@ footer {
 .hamburger-menu {
   display: none;
 }
+.mobile-break {
+  display: none;
+}
+
 /* RESPONSIVE */
 
 /* ipad */
@@ -749,6 +756,11 @@ footer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .event-card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* phone */
@@ -766,5 +778,13 @@ footer {
   .search-section form {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
+  }
+  .event-card-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .popular-events-section .section-header h2 {
+    max-width: 150px;
   }
 }
