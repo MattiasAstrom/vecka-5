@@ -713,9 +713,50 @@ footer {
 .align-items-center {
   display: flex;
   align-items: center;
-  gap: var(--spacing);
+  gap: calc(var(--spacing) * 4);
 }
 .color-purple {
   color: var(--purple-800);
   font-weight: 600;
+}
+.hamburger-menu {
+  display: none;
+}
+/* RESPONSIVE */
+
+/* ipad */
+@media (max-width: 900px) {
+  header nav,
+  .login-button {
+    display: none;
+  }
+  .hamburger-menu {
+    display: block;
+  }
+  .hero-section {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    img {
+      grid-row: span 2;
+    }
+  }
+}
+
+/* phone */
+@media (max-width: 600px) {
+  .hero-section {
+    .hero-images {
+      display: grid;
+      grid-template-columns: 1fr;
+
+      img {
+        grid-row: span 1;
+      }
+    }
+  }
 }
