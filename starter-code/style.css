@@ -237,6 +237,7 @@ html {
 /*** Global/base styles ***/
 
 body {
+  text-wrap: pretty;
   font-family: var(--font-inter);
   color: var(--gray-900);
   background-color: var(--white);
@@ -245,9 +246,7 @@ body {
 h1,
 h2,
 h3,
-h4,
-h5,
-h6 {
+h4 {
   font-family: var(--font-poppins);
   text-wrap: balance;
   line-height: 1.1;
@@ -265,10 +264,13 @@ h3 {
   font-size: var(--font-size-lg);
   font-weight: 600;
 }
+h4 {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+}
 
 p,
 a {
-  text-wrap: pretty;
   font-size: var(--font-size-md);
   font-weight: 400;
   color: var(--gray-600);
@@ -681,6 +683,7 @@ footer {
   color: var(--gray-600);
 }
 
+/* LOGO */
 .logo-text-black {
   font-size: var(--font-size-md);
   font-weight: 800;
